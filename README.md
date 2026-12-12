@@ -38,7 +38,9 @@ Ručna konzola s ESP32-S3 koja pokreće originalne GameBoy (DMG) igre.
 Svi moduli rade na 3,3 V. Pinovi odgovaraju firmwareu v0.2. Dio za napajanje (TP4056 + DW01, prekidač, TPS63020, Li-Po 103450) još nije sastavljen ni testiran, a mjerenje baterije (GPIO8) bit će uključeno u sljedećoj verziji firmwarea.
 *All modules run at 3.3 V. The pins match firmware v0.2. The power section (TP4056 + DW01, switch, TPS63020, Li-Po 103450) has not been built or tested yet; battery measurement (GPIO8) will be enabled in the next firmware version.*
 
-📋 **[Popis hardvera i raspored pinova / Hardware list and pinout](docs/shema/POPIS_HARDVERA.md)**
+🇬🇧 [Wiring diagram in English](docs/shema/shema_spajanja_en.png)
+
+📋 **Popis hardvera i raspored pinova:** [hrvatski](docs/shema/POPIS_HARDVERA.md) · **Hardware list and pinout:** [English](docs/shema/HARDWARE_LIST.md)
 
 ---
 
