@@ -69,6 +69,10 @@ Firmware koristi biblioteke i fontove otvorenog koda; licence su u mapi [`licens
 - [Arduino-ESP32](https://github.com/espressif/arduino-esp32) (LGPL-2.1) i [ESP-IDF](https://github.com/espressif/esp-idf) (Apache-2.0)
 - Fontovi / fonts: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) i [Barlow](https://github.com/jpt/barlow) (SIL OFL 1.1)
 
+## Licenca / License
+
+MIT, vidi / see [LICENSE](LICENSE).
+
 ---
 
 Autor / Author: **Marinko Vrbanić – petelash**
