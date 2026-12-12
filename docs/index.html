@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gameboy by petelash – demo</title>
+<style>
+  :root { --bg:#1b1e24; --pn:#2a2e36; --ac:#f2c14e; --tx:#e9e6df; --mu:#8a8f99; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--tx); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { margin: 0; font-size: 34px; } h1 span { color: var(--ac); } h1 small { color: var(--mu); font-size: 18px; font-weight: 400; }
+  h2 { color: var(--ac); margin: 40px 0 6px; font-size: 24px; }
+  p { margin: 6px 0; } .mu { color: var(--mu); } .en { color: var(--mu); font-style: italic; }
+  .upoz { background: var(--pn); border-left: 4px solid var(--ac); padding: 10px 14px; border-radius: 6px; margin: 18px 0; }
+  video { width: 100%; border-radius: 10px; background: #000; display: block; margin-top: 12px; }
+  .boot { max-width: 640px; }
+  .mreza { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-top: 14px; }
+  .mreza figure, .mob figure { margin: 0; background: var(--pn); border-radius: 10px; padding: 8px; }
+  .mreza img { width: 100%; display: block; image-rendering: pixelated; border-radius: 4px; }
+  figcaption { color: var(--mu); font-size: 14px; padding: 6px 4px 0; }
+  .mob { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin-top: 14px; }
+  .mob img { width: 100%; display: block; border-radius: 6px; }
+  a { color: var(--ac); }
+</style>
+</head>
+<body>
+<main>
+  <h1>ESP32 <span>Gameboy</span> <small>by petelash</small></h1>
+  <p>Ručna konzola s ESP32-S3 koja pokreće originalne GameBoy (DMG) igre.</p>
+  <p class="en">A handheld built on the ESP32-S3 that runs original GameBoy (DMG) games.</p>
+  <div class="upoz">Firmware je još u razvoju (v0.2). Ekrani su prikaz sučelja, a igre na snimkama su besplatne homebrew igre.<br>
+    <span class="en">The firmware is still in development (v0.2). Screens show the UI; the games shown are free homebrew titles.</span></div>
+
+  <h2>Uključivanje / Power on</h2>
+  <p class="mu">Uključi zvuk 🔊 · <span class="en">Turn the sound on</span></p>
+  <video class="boot" src="media/ukljucivanje.mp4" controls playsinline preload="metadata" poster="media/ukljucivanje.gif"></video>
+
+  <h2>WiFi prijenos igara / WiFi game transfer</h2>
+  <p>Konzola otvori vlastitu WiFi mrežu. Mobitel skenira QR kod i u pregledniku dodaje igre (.gb ili .zip) – bez aplikacije i bez interneta.</p>
+  <p class="en">The console opens its own WiFi network. The phone scans a QR code and adds games (.gb or .zip) in the browser – no app, no internet.</p>
+  <video src="media/wifi_prijenos_demo.mp4" controls playsinline preload="metadata" poster="media/wifi_prijenos_poster.jpg"></video>
+  <div class="mob">
+    <figure><img src="media/web_1_igre.png" alt="Igre"><figcaption>Igre na konzoli / Games</figcaption></figure>
+    <figure><img src="media/web_2_slanje.png" alt="Slanje"><figcaption>Slanje igara / Uploading</figcaption></figure>
+    <figure><img src="media/web_3_spremanja.png" alt="Spremanja"><figcaption>Spremanja i backup / Saves &amp; backup</figcaption></figure>
+    <figure><img src="media/web_4_uredaj.png" alt="Uređaj"><figcaption>Uređaj / Device</figcaption></figure>
+  </div>
+
+  <h2>Ekrani konzole / Console screens</h2>
+  <div class="mreza">
+    <figure><img src="media/konzola_1_popis.png" alt=""><figcaption>Popis igara, favoriti, 2P / Game list</figcaption></figure>
+    <figure><img src="media/konzola_2_igra.png" alt=""><figcaption>U igri: glasnoća / In game: volume</figcaption></figure>
+    <figure><img src="media/konzola_3_izbornik.png" alt=""><figcaption>Izbornik u igri / In-game menu</figcaption></figure>
+    <figure><img src="media/konzola_4_pozicije.png" alt=""><figcaption>3 pozicije za spremanje / 3 save slots</figcaption></figure>
+    <figure><img src="media/konzola_5_postavke.png" alt=""><figcaption>Postavke / Settings</figcaption></figure>
+    <figure><img src="media/konzola_6_o_uredaju.png" alt=""><figcaption>O uređaju / About</figcaption></figure>
+    <figure><img src="media/konzola_7_wifi_qr.png" alt=""><figcaption>WiFi: QR za spajanje / QR to join</figcaption></figure>
+    <figure><img src="media/konzola_8_wifi_prima.png" alt=""><figcaption>WiFi: primanje igre / Receiving a game</figcaption></figure>
+  </div>
+
+  <p style="margin-top:40px" class="mu">Firmware: <a href="https://github.com/petelash/gameboy-by-petelash">github.com/petelash/gameboy-by-petelash</a> ·
+    Shema, STL kućišta i detaljne upute nakon završetka projekta. · <span class="en">Wiring diagram, enclosure STL files and detailed instructions after the project is finished.</span></p>
+</main>
+</body>
+</html>

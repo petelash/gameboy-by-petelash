@@ -11,6 +11,26 @@ Ručna konzola s ESP32-S3 koja pokreće originalne GameBoy (DMG) igre.
 > Only the ready-to-flash firmware is published here; the source code is not.
 > The wiring diagram, the enclosure STL files and detailed instructions will be published when the project is finished.
 
+## 🎬 Demo
+
+**▶ [Videi sa zvukom i svi ekrani / Videos with sound and all screens](https://petelash.github.io/gameboy-by-petelash/)**
+
+| Uključivanje / Power on (🔊 [video sa zvukom](https://petelash.github.io/gameboy-by-petelash/)) | WiFi prijenos igara / WiFi game transfer |
+|:---:|:---:|
+| [<img src="docs/media/ukljucivanje.gif" width="400">](https://petelash.github.io/gameboy-by-petelash/) | [<img src="docs/media/wifi_prijenos_poster.jpg" width="400">](https://petelash.github.io/gameboy-by-petelash/) |
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="docs/media/konzola_1_popis.png" width="260"><br>Popis igara / Game list | <img src="docs/media/konzola_3_izbornik.png" width="260"><br>Izbornik u igri / In-game menu | <img src="docs/media/konzola_4_pozicije.png" width="260"><br>Pozicije / Save slots |
+| <img src="docs/media/konzola_5_postavke.png" width="260"><br>Postavke / Settings | <img src="docs/media/konzola_7_wifi_qr.png" width="260"><br>WiFi: QR kod | <img src="docs/media/konzola_8_wifi_prima.png" width="260"><br>WiFi: primanje igre / receiving |
+
+| Web stranica na mobitelu / Web page on the phone | | | |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/media/web_1_igre.png" width="190"> | <img src="docs/media/web_2_slanje.png" width="190"> | <img src="docs/media/web_3_spremanja.png" width="190"> | <img src="docs/media/web_4_uredaj.png" width="190"> |
+
+*Ekrani prikazuju sučelje firmwarea; igre na snimkama su besplatne homebrew igre.*
+*The screens show the firmware UI; the games shown are free homebrew titles.*
+
 ---
 
 ## Što radi (v0.2)
