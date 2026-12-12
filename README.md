@@ -5,11 +5,11 @@ Ručna konzola s ESP32-S3 koja pokreće originalne GameBoy (DMG) igre.
 
 > **⚠️ Firmware je još u razvoju (v0.2).**
 > Ovdje se objavljuje samo gotov firmware za flashanje; izvorni kod se ne objavljuje.
-> Shema spajanja, STL datoteke kućišta i detaljne upute bit će objavljene nakon završetka projekta.
+> [Shema spajanja](#-shema-spajanja--wiring-diagram) je objavljena; STL datoteke kućišta i detaljne upute bit će objavljene nakon završetka projekta.
 >
 > **⚠️ The firmware is still in development (v0.2).**
 > Only the ready-to-flash firmware is published here; the source code is not.
-> The wiring diagram, the enclosure STL files and detailed instructions will be published when the project is finished.
+> The [wiring diagram](#-shema-spajanja--wiring-diagram) is published; the enclosure STL files and detailed instructions will be published when the project is finished.
 
 ## 🎬 Demo
 
@@ -30,6 +30,13 @@ Ručna konzola s ESP32-S3 koja pokreće originalne GameBoy (DMG) igre.
 
 *Ekrani prikazuju sučelje firmwarea; igre na snimkama su besplatne homebrew igre.*
 *The screens show the firmware UI; the games shown are free homebrew titles.*
+
+## 🔌 Shema spajanja / Wiring diagram
+
+[<img src="docs/shema/shema_spajanja.png" width="900">](docs/shema/shema_spajanja.png)
+
+Svi moduli rade na 3,3 V. Pinovi odgovaraju firmwareu v0.2. Dio za napajanje (TP4056 + DW01, prekidač, TPS63020, Li-Po 103450) još nije sastavljen ni testiran, a mjerenje baterije (GPIO8) bit će uključeno u sljedećoj verziji firmwarea.
+*All modules run at 3.3 V. The pins match firmware v0.2. The power section (TP4056 + DW01, switch, TPS63020, Li-Po 103450) has not been built or tested yet; battery measurement (GPIO8) will be enabled in the next firmware version.*
 
 ---
 
@@ -57,8 +64,8 @@ Ručna konzola s ESP32-S3 koja pokreće originalne GameBoy (DMG) igre.
 
 ## Flashanje / Flashing
 
-Firmware je za **ESP32-S3 sa 16 MB flasha i 8 MB PSRAM-a (N16R8)**. Bez odgovarajućeg sklopovlja (ekran, kontroler, pojačalo) neće biti od koristi; shema dolazi kasnije.
-*The firmware is for an **ESP32-S3 with 16 MB flash and 8 MB PSRAM (N16R8)**. Without the matching hardware (display, controller, amplifier) it won't be useful; the wiring diagram will follow.*
+Firmware je za **ESP32-S3 sa 16 MB flasha i 8 MB PSRAM-a (N16R8)**. Spoji sklopovlje prema [shemi](#-shema-spajanja--wiring-diagram).
+*The firmware is for an **ESP32-S3 with 16 MB flash and 8 MB PSRAM (N16R8)**. Wire the hardware according to the [wiring diagram](#-shema-spajanja--wiring-diagram).*
 
 Preuzmi `gameboy-by-petelash-v0.2_merged.bin` iz [Releases](../../releases) i flashaj ga na adresu `0x0`:
 *Download `gameboy-by-petelash-v0.2_merged.bin` from [Releases](../../releases) and flash it at address `0x0`:*
